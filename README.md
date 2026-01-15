@@ -1,29 +1,31 @@
-# Job & Government Exam Application Tracker
-  
-This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
- You can find docs about Chef with useful information like how to deploy to production [here](https://docs.convex.dev/chef).
-  
-This project is connected to the Convex deployment named [`enduring-shepherd-989`](https://dashboard.convex.dev/d/enduring-shepherd-989).
-  
-## Project structure
-  
-The frontend code is in the `app` directory and is built with [Vite](https://vitejs.dev/).
-  
-The backend code is in the `convex` directory.
-  
-`npm run dev` will start the frontend and backend servers.
+# 📊 Job & Government Exam Application Tracker
 
-## App authentication
+The **Job & Government Exam Application Tracker** is a full-stack web application designed to help users efficiently track **job applications**, **government exam forms**, **exam dates**, **results**, and **performance insights** — all in one place.
 
-Chef apps use [Convex Auth](https://auth.convex.dev/) with Anonymous auth for easy sign in. You may wish to change this before deploying your app.
+This project was built to solve a real problem faced by students and job seekers who apply to multiple jobs and competitive exams simultaneously and struggle to manage deadlines and progress.
 
-## Developing and deploying your app
+---
 
-Check out the [Convex docs](https://docs.convex.dev/) for more information on how to develop with Convex.
-* If you're new to Convex, the [Overview](https://docs.convex.dev/understanding/) is a good place to start
-* Check out the [Hosting and Deployment](https://docs.convex.dev/production/) docs for how to deploy your app
-* Read the [Best Practices](https://docs.convex.dev/understanding/best-practices/) guide for tips on how to improve you app further
+## ✨ Key Features
 
-## HTTP API
+### 💼 Job Application Tracking
+- Track companies applied to
+- Monitor application status (Applied / Interview / Selected / Rejected)
+- Store interview dates and notes
 
-User-defined http routes are defined in the `convex/router.ts` file. We split these routes into a separate file from `convex/http.ts` to allow us to prevent the LLM from modifying the authentication routes.
+### 🏛️ Government Exam Tracking
+- Track exams applied for (UPSC, SSC, Banking, State exams, etc.)
+- Store exam dates and result status
+- Record marks/score obtained
+- Calculate time remaining for upcoming exams
+
+### 📈 Progress Overview
+- Total number of job applications
+- Total exams applied for
+- Upcoming exams with countdown
+- Performance tracking based on results
+
+
+
+
+
